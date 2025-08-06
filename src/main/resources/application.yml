@@ -1,0 +1,6 @@
+spring:
+  application:
+    name: animals
+
+server:
+  port: 8080
